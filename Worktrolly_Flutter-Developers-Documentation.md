@@ -70,7 +70,7 @@ The LoadingComponent.dart file generates a loader that is displayed while the pa
   * worktrolly_flutter/lib/common-tools/loading-component/LoadingComponent.dart
 ### b. widgets
 Flutter comes with a suite of powerful basic widgets. Here we define the style of some of our custom-built widgets that are used in our application.
-    i. flat-button
+#### **i. flat-button**
 * #### Custom Services Used:
   * ThemeService
 * #### Location: 
@@ -99,19 +99,19 @@ The NavigatorService handles the routing of pages in the application.
 * #### Location:
   * worktrolly_flutter/lib/services/NavigatorService/NavigatorService.dart
 ### d. ThemeService
-The ThemeService is where the colors used in the application are defined by using the required color’s hexcolor.
+The ThemeService is where the colors used in the application are defined by using hexcolor.
 * #### Location:
   * worktrolly_flutter/lib/services/ThemeService/ThemeService.dart
 
 ## 7) Interface
 An interface defines the syntax that any entity must hold. They define a set of methods available on an object.
 ### a. userInterface
-The userInterface defines the data of the user’s details. An object is created here which will be used in various places of the application.
+The userInterface defines the data of the user’s details. A user object is created here which will be used in various places of the application.
 * #### Location: 
   * worktrolly_flutter/lib/interface/userInterface.dart
 
 ## 8) pages
-The pages in the project design and give structure to every component. Each component has a <component>.dart, <componentHead>.dart and <componentBody.dart> file.  The <component>.dart file assembles the head and body files by the assistance of page-layout and navigators
+The pages in the project design and give structure to every component. Each component has a _component_.dart, _componentHead_.dart and _componentBody_.dart file.  The _component_.dart file assembles the head and body files by the assistance of page-layout and navigators
 ### a. home-component 
 The home-component is the page that first appears when a user visits the app.
 * #### Custom Services Used:
@@ -131,7 +131,7 @@ The login-component deals with the user login by means of login with google.
 * #### Location: 
   * worktrolly_flutter/lib/pages/login-component
 ### c. Page-layout
-The page-layout component brings together the <componentHead> and <componentBody>
+The page-layout component brings together the _componentHead_ and _componentBody_
 * #### Custom Services Used:
   * NavigatorService
   * ThemeService
